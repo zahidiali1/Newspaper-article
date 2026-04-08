@@ -1,0 +1,58 @@
+html {
+  font-size: 24px;
+}
+
+body {
+  background-color: aliceblue;
+}
+
+.newspaper {
+  font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  background-color: white;
+  padding: 2px 20px 20px 20px;
+  margin: 40px;
+  border: 2px solid white;
+  border-radius: 10px; 
+}
+
+.name {
+  font-size: 2rem;
+  font-family: "Times New Roman", serif;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 20px;
+}
+
+.date {
+  text-align: center;
+  margin: 20px;
+}
+
+.author {
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.headline {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.sub-headline {
+  font-size: 1.5em;
+  font-style: italic;
+  font-weight: 100;
+  margin: 20px 0;
+}
+
+.text {
+  line-height: 2em;
+  text-indent: 20px;
+}
+
+.text::first-letter {
+  font-weight: bold;
+  font-size: 2em;
+}
