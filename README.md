@@ -2,10 +2,6 @@
 
 A small front-end practice project: a newspaper/article page layout built with HTML and CSS.
 
-## Live Demo
-<!-- Enable GitHub Pages (Settings > Pages > Branch: main / root) then paste the link here -->
-- https://zahidiali1.github.io/Newspaper-article/
-
 ## What I Practiced
 - Semantic HTML structure for an article page
 - Typography and readable text layout
