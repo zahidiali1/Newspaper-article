@@ -1,7 +1,4 @@
-## `Newspaper-article`
-
-```md
-# Newspaper Article
+## Newspaper Article
 
 A small front-end practice project: a newspaper/article page layout built with HTML and CSS.
 
